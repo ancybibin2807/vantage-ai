@@ -1,31 +1,40 @@
 {
-    "business_name": "Vantage AI Solutions",
+    "business_name": "BrightSmile Dental Clinic",
     "services": [
         {
-            "name": "Custom AI Chatbots",
-            "description": "24/7 customer support bots trained on your data.",
-            "price": "$499 setup + $99/mo"
+            "name": "Routine Cleaning",
+            "description": "Professional dental cleaning and check-up for optimal oral health.",
+            "price": "$99"
         },
         {
-            "name": "Voice Assistants",
-            "description": "Interactive voice bots for appointment booking and lead gen.",
-            "price": "$799 setup + $149/mo"
+            "name": "Teeth Whitening",
+            "description": "Professional in-office whitening for a brighter, more confident smile.",
+            "price": "$299"
         },
         {
-            "name": "Process Automation",
-            "description": "Automating boring tasks using Python and AI.",
+            "name": "Orthodontics (Braces)",
+            "description": "Alignment services including traditional braces and clear aligners.",
+            "price": "Starting at $3,500"
+        },
+        {
+            "name": "Dental Implants",
+            "description": "Permanent solutions for missing teeth using high-quality titanium implants.",
             "price": "Custom Quote"
         }
     ],
-    "about": "Vantage AI helps small and medium businesses scale by leveraging cutting-edge AI technologies.",
+    "about": "BrightSmile Dental Clinic is dedicated to providing high-quality, compassionate dental care for families in our community.",
     "faq": [
         {
-            "question": "How long does it take to build?",
-            "answer": "A standard bot takes 3-5 business days to deploy."
+            "question": "Do you accept insurance?",
+            "answer": "Yes, we accept most major PPO insurance plans. Contact our office to verify your coverage."
         },
         {
-            "question": "Can it integrate with my CRM?",
-            "answer": "Yes, we support HubSpot, Salesforce, and custom CRM integrations."
+            "question": "Are you open on Saturdays?",
+            "answer": "Yes! We are open on Saturdays from 9 AM to 2 PM for your convenience."
+        },
+        {
+            "question": "Is emergency care available?",
+            "answer": "Absolutely. If you have a dental emergency, please call us immediately for a same-day appointment."
         }
     ]
 }
