@@ -1,0 +1,31 @@
+{
+    "business_name": "Vantage AI Solutions",
+    "services": [
+        {
+            "name": "Custom AI Chatbots",
+            "description": "24/7 customer support bots trained on your data.",
+            "price": "$499 setup + $99/mo"
+        },
+        {
+            "name": "Voice Assistants",
+            "description": "Interactive voice bots for appointment booking and lead gen.",
+            "price": "$799 setup + $149/mo"
+        },
+        {
+            "name": "Process Automation",
+            "description": "Automating boring tasks using Python and AI.",
+            "price": "Custom Quote"
+        }
+    ],
+    "about": "Vantage AI helps small and medium businesses scale by leveraging cutting-edge AI technologies.",
+    "faq": [
+        {
+            "question": "How long does it take to build?",
+            "answer": "A standard bot takes 3-5 business days to deploy."
+        },
+        {
+            "question": "Can it integrate with my CRM?",
+            "answer": "Yes, we support HubSpot, Salesforce, and custom CRM integrations."
+        }
+    ]
+}
