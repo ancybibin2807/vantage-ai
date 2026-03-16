@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vantage AI | Chatbot Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="generator.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar (Shared Aesthetic) -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <div class="logo-icon"></div>
+                <h1>Vantage<span>AI</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">
+                    <div class="nav-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                        <span>Preview Bot</span>
+                    </div>
+                </a>
+                <div class="nav-item active">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6M9 20v-10M15 20v-2M3 20h18"></path></svg>
+                    <span>Generator</span>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Generator Content -->
+        <main class="generator-main">
+            <header class="gen-header">
+                <h2>Chatbot Generator</h2>
+                <p>Define your business rules and generate your custom AI assistant.</p>
+            </header>
+
+            <div class="gen-grid">
+                <!-- Form Side -->
+                <section class="form-container glass">
+                    <form id="bot-form">
+                        <div class="input-group">
+                            <label>Business Name</label>
+                            <input type="text" id="biz-name" placeholder="e.g. BrightSmile Dental" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>About Business</label>
+                            <textarea id="biz-about" placeholder="Describe what the business does..." rows="3"></textarea>
+                        </div>
+
+                        <div class="section-title">Services & Pricing</div>
+                        <div id="services-list" class="dynamic-list">
+                            <!-- Services added here -->
+                        </div>
+                        <button type="button" class="add-btn" onclick="addService()">+ Add Service</button>
+
+                        <div class="section-title">Common FAQs</div>
+                        <div id="faq-list" class="dynamic-list">
+                            <!-- FAQs added here -->
+                        </div>
+                        <button type="button" class="add-btn" onclick="addFAQ()">+ Add FAQ</button>
+
+                        <div class="form-actions">
+                            <button type="button" id="generate-btn" class="primary-btn">Generate Knowledge Base</button>
+                            <button type="button" id="download-btn" class="secondary-btn" disabled>Download JSON</button>
+                        </div>
+                    </form>
+                </section>
+
+                <!-- Configuration/Result Side -->
+                <section class="config-view">
+                    <div class="config-header">
+                        <h3>Configuration Preview</h3>
+                        <span id="copy-hint">JSON Output</span>
+                    </div>
+                    <pre id="json-preview" class="glass">{}</pre>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="generator.js"></script>
+</body>
+</html>
